@@ -1,0 +1,11 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+
+
+html { font-size: 62.5%; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+ol,ul { list-style: none; }
+a { text-decoration: none; color: inherit; }
+img { vertical-align: middle; }
+button,fieldset { border: 0; }
+legend { display: none; }
+
